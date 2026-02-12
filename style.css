@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', 'sans-serif';
+    background: linear-gradient(135deg,#667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.calculator {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    max-width: 350px;
+    width: 100%;
+}
+
+.display {
+    background: rgba(0, 0, 0, 0.3);
+    color: white;
+    font-size: 2.5em;
+    padding: 20px;
+    text-align: right;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    word-break: break-all;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+button {
+    height: 70px;
+    border: none;
+    border-radius: 15px;
+    font-size: 1.5em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.1s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.zero {
+    grid-column: span 2;
+}
+
+.operator {
+    background: linear-gradient(45deg, #ff6b6b, #feca57);
+    color: white;
+}
+
+.operator:hover {
+    background: linear-gradient(45deg, #ff5252, #ffb300);
+}
+
+.equals {
+    background: linear-gradient(45deg, #00d4aa, #00b894);
+    color: white;
+    grid-row: span 2;
+}
+
+.equals:hover {
+    background: linear-gradient(45deg, #00c9a0, #00a085);
+}
+
+.clear {
+    background: linear-gradient(45deg, #e17055, #d63031);
+    color: white;
+}
+
+.clear:hover {
+    background: linear-gradient(45deg, #c44569, #b72536);
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        padding: 20px;
+    }
+    
+    button {
+        height: 60px;
+        font-size: 1.3em;
+    }
+}
